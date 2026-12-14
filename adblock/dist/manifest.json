@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-13T09:18:14Z",
+  "generatedAt": "2026-12-14T09:43:04Z",
   "lists": [
     {
       "id": "japan-1",
@@ -13,16 +13,16 @@
     {
       "id": "easylist-1",
       "file": "easylist-1.json",
-      "rules": 63367,
-      "sha256": "528a2efdb7d33c19f988274a86373c313ab2dd7ccb05d740fa68c8482e97d322",
+      "rules": 61122,
+      "sha256": "652b90d83a561889715bea9fc45f34183899e89dc167b32d231b8f0f9603ee0e",
       "source": "EasyList (https://easylist.to/)",
       "license": "CC-BY-SA-3.0"
     },
     {
       "id": "easyprivacy-1",
       "file": "easyprivacy-1.json",
-      "rules": 56991,
-      "sha256": "74db52a9cd0352f103d75ceedf32b8e68bbf20699870dfc4861f392949e55c33",
+      "rules": 57001,
+      "sha256": "03806157d2f2d4b5c2b9e05c6a858dfdc8c80d39f5d452e79f0cc80ffb8d9a2a",
       "source": "EasyPrivacy (https://easylist.to/)",
       "license": "CC-BY-SA-3.0"
     }
