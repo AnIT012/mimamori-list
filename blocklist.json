@@ -1,10 +1,17 @@
 {
   "version": 1,
-  "generatedAt": "2026-10-28T15:04:53+09:00",
+  "generatedAt": "2026-12-24T11:38:39+09:00",
   "sources": [
     "caa"
   ],
   "sites": [
+    {
+      "host": "ashada.shop",
+      "company": "株式会社RAVIPA",
+      "date": "2026-12-23",
+      "notice": "https://www.caa.go.jp/notice/entry/048541/",
+      "kind": "行政処分"
+    },
     {
       "host": "churumi.com",
       "company": "株式会社WELLVY",
